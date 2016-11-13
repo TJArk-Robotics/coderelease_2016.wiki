@@ -41,7 +41,7 @@ fitball() is in charge of finding the edge points of a ballspot and trying to fi
 First step: 
 choose three points called guesspoint inside the circle whose center is ballspot and radius is calculated in BallSpotProvider. These three guesspoints should not be on a same line, so that the edge points found will not repeat. Then using these three guesspoints as start points to trace from the guesspoint to the region’s extrema. There are eight scan lines and they will finish when finding enough green pixels. The scan lines’ scanning directions and guesspoints  are shown by the following figures:
 guesspoint_1:
- 
+ ![image]https://github.com/TJArk-Robotics/Vision_Ball_Perceptor_2016/blob/master/guesspoint1.png
 guesspoint_2:
  
 guesspoint_3:
