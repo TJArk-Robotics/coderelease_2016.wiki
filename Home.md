@@ -1,29 +1,28 @@
-
-TJArk Vision Ball Perceptor
-Usage
+#TJArk Vision Ball Perceptor
+##Usage
 In order to use this code, the B-Human's framework should be needed. If you want to use this code based on other code releases, you might need to make some change and manually adapt this code to your own code base.
 In order to implement this module, a copy of the modules and representations must be placed in their corresponding folders, Src/Modules/Perception and Src/Representations/Perception respectively. For further information, please refer to the BHuman Coderelease.
 
 For the sake of simplicity, we follow the same structure as the code. There are two modules in this algorithm: BallSpotProvider and BallPerceptor. This page will make a short description of these two modules.
 
-BallSpotProvider: 
+##BallSpotProvider: 
 This module is responsible for finding ballspots that might be the center of a ball and transferring them to the BallPerceptor. As the ball used in RoboCup2016 has a black and white ball print on it, so we need to search all the white regions (provided by the ScanLine representation which provides image regions classified by colors. For further information, please refer to the BHuman Coderelease.) and use some criteria to discard the points that is impossible a ball obviously.
 More information can be found in the BallSpotProvider page.
 
-BallPerceptor: 
+##BallPerceptor: 
 BallPerceptor is in charge of finding a most possible ball among all the ballspots which are provided by BallSpotsProvider. It also calculates the radius, center and distance of the ballspots. Then it transfers them to blackboard so that other modules can use it for further computation.
 More information can be found in the BallPerceptor page.
 
-BallSpotProvider page:
+##BallSpotProvider page:
 
 There are mainly two steps in BallSpotProvider. 
-First step: 
+###First step: 
 The first step is realized by the function called searchScanLines(). It searches all the white regions obtained by the scan lines that scan from the top to the bottom of the image, which is provided by representation called ScanlineRegionsClipped. Then it calculates the midpoint of the segment that was the overlapping part of scanlines and white regions. We use this point as an initial point to scan up, down, left and right to find the edge points of the white regions. Those edge points might be the edge points of realistic ball. When the color changes from black or white to green, we consider it is ready to reach the edge points. In order to eliminate the influence of noises, we set a parameter called skipped. Only when it skips several green pixels consecutively, can we stop the scan. After that we can get four possible edge points and calculate the ballspot center position by using the following fomula:
 x = ((left_stop_pixel + left_skipped) + (right_stop_pixel – right_skipped)) / 2
 y = ((up_stop_pixel + up_skipped) + (up_stop_pixel – up_skipped)) / 2
 Then we can calculate the center and radius of the ballspot according to the four edge points, which will be used by the filter in second step.
 
-Second step: 
+###Second step: 
 The second step is realized by the function call getBallSpot(). It uses three criteria to judge whether it is a valid ballspot, if not, just discard it. Those criteria are detailed as follow:
 (1) Is the ballspot on robots? Discard it if return true. It is realized by the function called isOnRobot().
 (2) Is the ballspot's distance to the robot valid? Discard it if return false.
@@ -31,22 +30,24 @@ The second step is realized by the function call getBallSpot(). It uses three cr
 After filtering the candidate ballspots using the above three criteria, we can discard a lot of invalid ballspots and reduce a lot of computation.
 
 
-BallPerceptor page:
+##BallPerceptor page:
 
 The BallPerceptor includes two function mainly: fitball() and classifyBalls2(). The fitball() function finds 24 edge points based on the ballspots and try to fit a circle using those edge points. If success, it saves the ballspot as a possible ball. Then all the possible balls are transferred to the second function called classifyBalls2(). classifyBalls2() is a classifier which uses some criteria to decide whether the possible ball is a valid ball. This classifier also assigns a score to those possible ball that meet the criteria, so that we can choose the most possible ball from them. These two function will be detailed as follow:
 
 fitball():
 fitball() is in charge of finding the edge points of a ballspot and trying to fit a circle based on those edge points. If success, it considers the ballspot as a possible ball. This function consists two steps:
 
-First step: 
+###First step: 
 choose three points called guesspoint inside the circle whose center is ballspot and radius is calculated in BallSpotProvider. These three guesspoints should not be on a same line, so that the edge points found will not repeat. Then using these three guesspoints as start points to trace from the guesspoint to the region’s extrema. There are eight scan lines and they will finish when finding enough green pixels. The scan lines’ scanning directions and guesspoints  are shown by the following figures:
+
 guesspoint_1:
- ![image]https://github.com/TJArk-Robotics/Vision_Ball_Perceptor_2016/blob/master/guesspoint1.png
+ ![image](https://github.com/TJArk-Robotics/Vision_Ball_Perceptor_2016/blob/master/guesspoint1.png)
 guesspoint_2:
- 
+  ![image](https://github.com/TJArk-Robotics/Vision_Ball_Perceptor_2016/blob/master/guesspoint2.png)
 guesspoint_3:
- 
-Second step: 
+ ![image](https://github.com/TJArk-Robotics/Vision_Ball_Perceptor_2016/blob/master/guesspoint3.png)
+
+###Second step: 
 After the first step, we get 24 edge points of a ballspot. In the second step we use these edge points to try to fit a circle. We use RANSAC algorithm to fit them. Since the method of least squares can be influenced by noise easily and the edge points found in the first step sometimes contain a few noise point, the RANSAC algorithm can get a better performance than the least squares method. 
 Through these two steps descripted above, we get some possible ball. Then we re-calculate their center and radius and transfer them to classifyballs2(). 
 
