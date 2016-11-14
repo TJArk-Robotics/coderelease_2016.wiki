@@ -1,5 +1,10 @@
 #BallPerceptor
-
+## Table of contents
+[1.Description](#headers1)    
+[2.fitball()](#headers2)  
+[3.classifyBalls2()](#headers3)
+<a name="headers1"/>  
+## 1.Description  
 The BallPerceptor includes two function mainly: fitball() and classifyBalls2(). The fitball() function finds 24 edge points based on the ballspots and try to fit a circle using those edge points. If success, it saves the ballspot as a possible ball. Then all the possible balls are transferred to the second function called classifyBalls2(). classifyBalls2() is a classifier which uses some criteria to decide whether the possible ball is a valid ball. This classifier also assigns a score to those possible ball that meet the criteria, so that we can choose the most possible ball from them. These two function will be detailed as follow:
 
 fitball():
