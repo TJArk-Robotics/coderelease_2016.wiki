@@ -1,7 +1,15 @@
+##### Table of Contents  
+[Headers](#headers)  
+[Emphasis](#emphasis)  
+...snip...    
+<a name="headers"/>
+## Headers
+
 #TJArk Vision Ball Perceptor
-##Table of contents
-[1.Usage](#1)
-<h2 id="1">1.Usage</h2>
+## Table of contents
+[1.Usage](#headers)
+<a name="headers"/>
+## Usage
 In order to use this code, the B-Human's framework should be needed. If you want to use this code based on other code releases, you might need to make some change and manually adapt this code to your own code base.
 In order to implement this module, a copy of the modules and representations must be placed in their corresponding folders, *Src/Modules/Perception* and *Src/Representations/Perception* respectively. For further information, please refer to the [BHuman Coderelease](https://github.com/bhuman/BHumanCodeRelease "BHuman Coderelease").
 For the sake of simplicity, we follow the same structure as the code. There are two modules in this algorithm: BallSpotProvider and BallPerceptor. This page will make a short description of these two modules.
