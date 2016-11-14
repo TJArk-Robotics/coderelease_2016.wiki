@@ -14,10 +14,10 @@
 ## Usage
 In order to use this code, the B-Human's framework should be needed. If you want to use this code based on other code releases, you might need to make some change and manually adapt this code to your own code base.
 In order to implement this module, a copy of the modules and representations must be placed in their corresponding folders, *Src/Modules/Perception* and *Src/Representations/Perception* respectively. For further information, please refer to the [BHuman Coderelease](https://github.com/bhuman/BHumanCodeRelease "BHuman Coderelease").
-For the sake of simplicity, we follow the same structure as the code. There are two modules in this algorithm: BallSpotProvider and BallPerceptor. This page will make a short description of these two modules.
+For the sake of simplicity, we follow the same structure as the code. There are two modules in this algorithm: [BallSpotProvider](#headers2)and [BallPerceptor](#headers3). This page will make a short description of these two modules.
 <a name="headers2"/>
 ## 2.BallSpotProvider
-This module is responsible for finding ballspots that might be the center of a ball and transferring them to the BallPerceptor. As the ball used in RoboCup2016 has a black and white ball print on it, so we need to search all the white regions (provided by the ScanLine representation which provides image regions classified by colors. For further information, please refer to the BHuman Coderelease.) and use some criteria to discard the points that is impossible a ball obviously.
+This module is responsible for finding ballspots that might be the center of a ball and transferring them to the BallPerceptor. As the ball used in RoboCup2016 has a black and white ball print on it, so we need to search all the white regions (provided by the ScanLine representation which provides image regions classified by colors. For further information, please refer to the [BHuman Coderelease](https://github.com/bhuman/BHumanCodeRelease "BHuman Coderelease").) and use some criteria to discard the points that is impossible a ball obviously.
 More information can be found in the BallSpotProvider page.
 <a name="headers3"/>
 ## 3.BallPerceptor
