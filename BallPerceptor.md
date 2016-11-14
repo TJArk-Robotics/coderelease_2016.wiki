@@ -44,6 +44,5 @@ Then this function goes through all the pixels inside the square whose center is
 `Score=tansig(ratio,0.3f)*0.2f + tansig(ratilTotal,1.2f)*0.4f + tansig(ratioGreen,0.7f)*0.4f`
 
 ***
-The tansig function can be seen in the BallPerceptor.cpp
-
+The tansig function can be seen in the BallPerceptor.cpp   
 It is only confirmed to be a valid ball if all the 7 indexes above meet the requirements and the score exceeds the threshold. Finally, if no valid ball is confirmed, we can simply comprehend that as there’s no ball in the field of vision. If more than one ball is confirmed, we’ll take the one with the highest score as the convincing one.
