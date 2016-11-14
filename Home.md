@@ -1,10 +1,3 @@
-##### Table of Contents  
-[Headers](#headers)  
-[Emphasis](#emphasis)  
-...snip...    
-<a name="headers"/>
-## Headers
-
 #TJArk Vision Ball Perceptor
 ## Table of contents
 [1.Usage](#headers1)  
