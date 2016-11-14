@@ -12,7 +12,7 @@ The BallPerceptor includes two function mainly: [fitball()](#headers2) and [clas
 fitball() is in charge of finding the edge points of a ballspot and trying to fit a circle based on those edge points. If success, it considers the ballspot as a possible ball. This function consists two steps:
 
 ###First step: 
-choose three points called guesspoint inside the circle whose center is ballspot and radius is calculated in BallSpotProvider. These three guesspoints should not be on a same line, so that the edge points found will not repeat. Then using these three guesspoints as start points to trace from the guesspoint to the region’s extrema. There are eight scan lines and they will finish when finding enough green pixels. The scan lines’ scanning directions and guesspoints  are shown by the following figures:
+choose three points called guesspoint inside the circle whose center is ballspot and radius is calculated in [BallSpotProvider](https://github.com/TJArk-Robotics/Vision_Ball_Perceptor_2016/wiki/BallSpotProvider). These three guesspoints should not be on a same line, so that the edge points found will not repeat. Then using these three guesspoints as start points to trace from the guesspoint to the region’s extrema. There are eight scan lines and they will finish when finding enough green pixels. The scan lines’ scanning directions and guesspoints  are shown by the following figures:
 ***  
 guesspoint_1:
  ![guesspoint_1](https://github.com/TJArk-Robotics/Vision_Ball_Perceptor_2016/blob/master/guesspoint1.png "guesspoint1")
