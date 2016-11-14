@@ -1,7 +1,11 @@
+
+>Li Dairong edited this page on Nov.14,2016
+***
+
 #TJArk Vision Ball Perceptor
 ##Usage
 In order to use this code, the B-Human's framework should be needed. If you want to use this code based on other code releases, you might need to make some change and manually adapt this code to your own code base.
-In order to implement this module, a copy of the modules and representations must be placed in their corresponding folders, Src/Modules/Perception and Src/Representations/Perception respectively. For further information, please refer to the BHuman Coderelease.
+In order to implement this module, a copy of the modules and representations must be placed in their corresponding folders, *Src/Modules/Perception* and *Src/Representations/Perception* respectively. For further information, please refer to the [BHuman Coderelease](https://github.com/bhuman/BHumanCodeRelease "BHuman Coderelease").
 
 For the sake of simplicity, we follow the same structure as the code. There are two modules in this algorithm: BallSpotProvider and BallPerceptor. This page will make a short description of these two modules.
 
@@ -41,11 +45,11 @@ fitball() is in charge of finding the edge points of a ballspot and trying to fi
 choose three points called guesspoint inside the circle whose center is ballspot and radius is calculated in BallSpotProvider. These three guesspoints should not be on a same line, so that the edge points found will not repeat. Then using these three guesspoints as start points to trace from the guesspoint to the region’s extrema. There are eight scan lines and they will finish when finding enough green pixels. The scan lines’ scanning directions and guesspoints  are shown by the following figures:
 
 guesspoint_1:
- ![image](https://github.com/TJArk-Robotics/Vision_Ball_Perceptor_2016/blob/master/guesspoint1.png)
+ ![guesspoint_1](https://github.com/TJArk-Robotics/Vision_Ball_Perceptor_2016/blob/master/guesspoint1.png "guesspoint1")
 guesspoint_2:
-  ![image](https://github.com/TJArk-Robotics/Vision_Ball_Perceptor_2016/blob/master/guesspoint2.png)
+  ![guesspoint_2](https://github.com/TJArk-Robotics/Vision_Ball_Perceptor_2016/blob/master/guesspoint2.png)
 guesspoint_3:
- ![image](https://github.com/TJArk-Robotics/Vision_Ball_Perceptor_2016/blob/master/guesspoint3.png)
+ ![guesspoint_3](https://github.com/TJArk-Robotics/Vision_Ball_Perceptor_2016/blob/master/guesspoint3.png)
 
 ###Second step: 
 After the first step, we get 24 edge points of a ballspot. In the second step we use these edge points to try to fit a circle. We use RANSAC algorithm to fit them. Since the method of least squares can be influenced by noise easily and the edge points found in the first step sometimes contain a few noise point, the RANSAC algorithm can get a better performance than the least squares method. 
