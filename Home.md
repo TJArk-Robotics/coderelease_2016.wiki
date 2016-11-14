@@ -1,7 +1,3 @@
-
->Li Dairong edited this page on Nov.14,2016
-***
-
 #TJArk Vision Ball Perceptor
 ##Usage
 In order to use this code, the B-Human's framework should be needed. If you want to use this code based on other code releases, you might need to make some change and manually adapt this code to your own code base.
