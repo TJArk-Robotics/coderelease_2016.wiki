@@ -21,7 +21,8 @@ guesspoint_2:
 guesspoint_3:
  ![guesspoint_3](https://github.com/TJArk-Robotics/Vision_Ball_Perceptor_2016/blob/master/guesspoint3.png)  
 ***
-The edges found is as follows(which are yellow):
+The edges found is as follows(which are yellow):   
+
 ![edgePic](https://github.com/TJArk-Robotics/Vision_Ball_Perceptor_2016/blob/master/edgePic.png) 
 
 ###Second step: 
@@ -51,5 +52,6 @@ The tansig function can be seen in the [BallPerceptor.cpp](https://github.com/bh
 It is only confirmed to be a valid ball if all the 7 indexes above meet the requirements and the score exceeds the threshold. Finally, if no valid ball is confirmed, we can simply comprehend that as there’s no ball in the field of vision. If more than one ball is confirmed, we’ll take the one with the highest score as the convincing one.
 
 The performance of this module is as follows:
-![near_circle_good](https://github.com/TJArk-Robotics/Vision_Ball_Perceptor_2016/blob/master/near_circle_good.png) 
-![near_circle_good](https://github.com/TJArk-Robotics/Vision_Ball_Perceptor_2016/blob/master/goal_line.png) 
+![near_circle_good](https://github.com/TJArk-Robotics/Vision_Ball_Perceptor_2016/blob/master/near_circle_good.png)    
+
+![goal_line](https://github.com/TJArk-Robotics/Vision_Ball_Perceptor_2016/blob/master/goal_line.png) 
