@@ -46,3 +46,5 @@ Then this function goes through all the pixels inside the square whose center is
 ***
 The tansig function can be seen in the [BallPerceptor.cpp](https://github.com/bhuman/BHumanCodeRelease ).  
 It is only confirmed to be a valid ball if all the 7 indexes above meet the requirements and the score exceeds the threshold. Finally, if no valid ball is confirmed, we can simply comprehend that as there’s no ball in the field of vision. If more than one ball is confirmed, we’ll take the one with the highest score as the convincing one.
+
+The performance of this module is as follows:
