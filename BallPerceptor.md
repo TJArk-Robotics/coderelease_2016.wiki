@@ -53,6 +53,6 @@ It is only confirmed to be a valid ball if all the 7 indexes above meet the requ
 
 The performance of this module is as follows:   
 
-   ![near_circle_good](https://github.com/TJArk-Robotics/Vision_Ball_Perceptor_2016/blob/master/near_circle_good.png)    
+   ![near_circle_good](https://github.com/TJArk-Robotics/Vision_Ball_Perceptor_2016/blob/master/near_circle_good)    
 
    ![goal_line](https://github.com/TJArk-Robotics/Vision_Ball_Perceptor_2016/blob/master/goal_line.png) 
