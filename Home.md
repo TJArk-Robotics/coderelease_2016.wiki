@@ -11,8 +11,8 @@ For the sake of simplicity, we follow the same structure as the code. There are 
 <a name="headers2"/>
 ## 2.BallSpotProvider
 This module is responsible for finding ballspots that might be the center of a ball and transferring them to the BallPerceptor. As the ball used in RoboCup2016 has a black and white ball print on it, so we need to search all the white regions (provided by the ScanLine representation which provides image regions classified by colors. For further information, please refer to the [BHuman Coderelease](https://github.com/bhuman/BHumanCodeRelease "BHuman Coderelease").) and use some criteria to discard the points that is impossible a ball obviously.
-More information can be found in the [BallSpotProvider](https://github.com/TJArk-Robotics/Vision_Ball_Perceptor_2016/wiki/BallSpotProvider).  
+More information can be found in the [BallSpotProvider](https://github.com/TJArk-Robotics/Vision_Ball_Perceptor_2016/wiki/BallSpotProvider) page.  
 <a name="headers3"/>
 ## 3.BallPerceptor
 BallPerceptor is in charge of finding a most possible ball among all the ballspots which are provided by BallSpotsProvider. It also calculates the radius, center and distance of the ballspots. Then it transfers them to blackboard so that other modules can use it for further computation.
-More information can be found in the BallPerceptor page.
+More information can be found in the [BallPerceptor](https://github.com/TJArk-Robotics/Vision_Ball_Perceptor_2016/wiki/BallPerceptor) page.
