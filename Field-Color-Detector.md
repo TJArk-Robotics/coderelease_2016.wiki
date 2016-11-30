@@ -12,7 +12,7 @@ b. Find histogram of S channel.
 ![Typical S channel histogram](https://github.com/TJArk-Robotics/coderelease_2016/blob/master/Typical%20S%20channel%20histogram.png "Typical S channel histogram")   
 ***
 c. Using GMM algorithm fit the histogram.   
-** Fig 3. Fit with GMM (K = 3) **  
+**Fig 3. Fit with GMM (K = 3)**  
 
 ![Fit with GMM (K = 3)](https://github.com/TJArk-Robotics/coderelease_2016/blob/master/Fit%20with%20GMM%20(K%20%3D%203).png "Fit with GMM (K = 3)")    
 ***
