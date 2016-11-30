@@ -2,9 +2,11 @@
  
 ***
 a. Convert every frame of image to HSV color Space (Fig. 1 Image of Field).
+    
 ![Image of Field](https://github.com/TJArk-Robotics/coderelease_2016/blob/master/Image%20of%20field.png "Image of Field")
 ***                                                  
-b. Find histogram of S channel (Fig. 2 Typical S channel histogram)   
+b. Find histogram of S channel (Fig. 2 Typical S channel histogram)
+      
 ![Typical S channel histogram](https://github.com/TJArk-Robotics/coderelease_2016/blob/master/Typical%20S%20channel%20histogram.png "Typical S channel histogram")   
 ***
 c. Using GMM algorithm fit the histogram ( Fig 3. Fit with GMM (K = 3))   
