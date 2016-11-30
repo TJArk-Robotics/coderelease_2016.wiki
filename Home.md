@@ -1,8 +1,12 @@
-#TJArk Vision Ball Perceptor
+#TJArk Notable Work in RoboCup 2016 
 ## Table of contents
-[1.Usage](#headers1)  
-[2.BallSpotProvider](#headers2)  
-[3.BallPerceptor](#headers3)
+[1. Black and White Ball Perceptor](#headers1)
+[1.1 Usage](#headers1)  
+[1.2 BallSpotProvider](#headers2)  
+[1.3 BallPerceptor](#headers3)
+[2. Field Color Detector Based on GMM](#headers4)
+
+# Black and White Ball Perceptor
 <a name="headers1"/>
 ## Usage
 In order to use this code, the B-Human's framework should be needed. If you want to use this code based on other code releases, you might need to make some change and manually adapt this code to your own code base.
