@@ -26,4 +26,6 @@ BallPerceptor is in charge of finding a most possible ball among all the ballspo
 More information can be found in the [BallPerceptor](https://github.com/TJArk-Robotics/Vision_Ball_Perceptor_2016/wiki/BallPerceptor) page.
 
 <a name="headers5"/>
-### 2. Field Color Detector Based on GMM
+### 2. Field Color Detector Based on GMM   
+The most important key point in a fully calibration vision system is to build an auto field color detector. In our current vision system, we are using Gaussian Mixture Model (GMM) to segment every frame of images.
+More information can be found in the [Field Color Detector](https://github.com/TJArk-Robotics/Vision_Ball_Perceptor_2016/wiki/BallPerceptor) page.
