@@ -1,7 +1,7 @@
 ##Here are image processing steps: 
  
 ***
-a. Convert every frame of image to HSV color Space.
+a. Convert every frame of image to HSV color Space.   
 ** Fig. 1 Image of Field:**
     
 ![Image of Field](https://github.com/TJArk-Robotics/coderelease_2016/blob/master/Image%20of%20field.png "Image of Field")
